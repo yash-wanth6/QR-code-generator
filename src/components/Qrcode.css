@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.img{
+    margin-bottom: 5px;
+}
+h1{
+    font-weight: 400;
+    font-size: 25px;
+}
+.label{
+    margin-top: 5px;
+    margin-bottom: 3px;
+    display: block;
+}
+.qrinput{
+    width: 450px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid grey;
+    padding: 10px;
+}
+.qrsize{
+    width: 450px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid grey;
+    padding: 10px;
+}
+button{
+    margin: 10px 10px;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 400;
+    cursor: pointer;
+}
+.generateqr{
+    background-color: green;
+    color: white;
+}
+.downloadqr{
+    background-color: blue;
+    color: white;
+}
+h6{
+    text-align: center;
+    font-size: 12px;
+    font-weight: 200;
+}
+h3{
+    font-weight: 300;
+    color: red;
+}
